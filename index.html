@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment #6 — JavaScript Basics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Assignment #6 — JavaScript Basics (DOM & Events)</h1>
+    <p>Student: <strong>Aida Kentay</strong> | Group: SE-23</p>
+  </header>
+
+  <main>
+    <!-- Task 0 & 1 -->
+    <section id="task1">
+      <h2>Task 0–1: Console and Variables</h2>
+      <p>Open your browser console to see the results.</p>
+    </section>
+
+    <!-- Task 2 -->
+    <section id="task2">
+      <h2>Task 2: Changing Content</h2>
+      <p id="changeText">This text will change when you click the button.</p>
+      <button id="changeBtn">Change Text</button>
+    </section>
+
+    <!-- Task 3 -->
+    <section id="task3">
+      <h2>Task 3: Changing Styles</h2>
+      <div id="colorBox" class="box">This is a color box.</div>
+      <button id="colorBtn">Change Color</button>
+      <button id="fontBtn">Change Font Size</button>
+    </section>
+
+    <!-- Task 4 -->
+    <section id="task4">
+      <h2>Task 4: Add and Remove List Items</h2>
+      <ul id="itemList">
+        <li>Item 1</li>
+      </ul>
+      <button id="addItem">Add Item</button>
+      <button id="removeItem">Remove Item</button>
+    </section>
+
+    <!-- Task 5 -->
+    <section id="task5">
+      <h2>Task 5: Mouse Events</h2>
+      <div id="hoverBox" class="hover-box">Hover over me!</div>
+    </section>
+
+    <!-- Task 6 -->
+    <section id="task6">
+      <h2>Task 6: Keyboard Events</h2>
+      <input type="text" id="liveInput" placeholder="Type something...">
+      <p>Output: <span id="outputText"></span></p>
+    </section>
+
+    <!-- Task 7 -->
+    <section id="task7">
+      <h2>Task 7: Simple Calculator</h2>
+      <input type="number" id="num1" placeholder="Number 1">
+      <input type="number" id="num2" placeholder="Number 2">
+      <div class="calc-buttons">
+        <button onclick="calculate('+')">+</button>
+        <button onclick="calculate('-')">−</button>
+        <button onclick="calculate('*')">×</button>
+        <button onclick="calculate('/')">÷</button>
+      </div>
+      <p>Result: <span id="calcResult"></span></p>
+    </section>
+
+    <!-- Task 8 -->
+    <section id="task8">
+      <h2>Task 8: To-Do List</h2>
+      <input type="text" id="todoInput" placeholder="Enter a task">
+      <button id="addTask">Add Task</button>
+      <ul id="todoList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 | EduOnline JavaScript Assignment</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
